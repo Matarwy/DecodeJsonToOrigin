@@ -1,5 +1,7 @@
 import json
 
+import utils.transport
+import utils.session
 filename = 'YourFile.json'  # file name we want to compress
 newname = filename.replace('.json', '.min.json')  # Output file name
 
